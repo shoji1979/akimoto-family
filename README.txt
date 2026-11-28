@@ -1,0 +1,1 @@
+GitHub Actions の Import website images を手動実行。取得結果は Artifacts の family-site-with-images 内に index.html と image-report.txt として出力。公開は行いません。写真の利用許諾を確認してください。
